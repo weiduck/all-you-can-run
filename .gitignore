@@ -15,6 +15,8 @@ __pycache__/
 雪場/*/data/dem/
 雪場/*/data/photo/
 雪場/*/data/ref/
+# 地表分類（ESA WorldCover，CC BY 4.0）只有幾 KB，可以公開，跟著進版控
+!雪場/*/data/landcover/*.png
 # 送雲端的工作夾每次送件重新組：裡面的 .py 是 影片工具/雲端腳本/ 的複本
 雪場/*/影片/colab_job/*.py
 

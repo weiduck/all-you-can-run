@@ -1,0 +1,23 @@
+{
+ "來源": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif",
+ "出處": "© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium",
+ "授權": "CC BY 4.0",
+ "西": 121.2725,
+ "北": 24.1495,
+ "每格_度": 8.333333333333333e-05,
+ "寬": 264,
+ "高": 228,
+ "分類": {
+  "10": "樹林",
+  "20": "灌叢",
+  "30": "草地",
+  "40": "農地",
+  "50": "建成地",
+  "60": "裸地",
+  "70": "雪冰",
+  "80": "水",
+  "90": "溼地",
+  "95": "紅樹林",
+  "100": "苔蘚地衣"
+ }
+}

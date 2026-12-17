@@ -1,4 +1,4 @@
-# 從空照圖分出「開闊地／森林」，做冬季貼圖、樹的位置、滑道與纜車的最終資料，並和官方數字比對
+# 從空照圖（或公開的地表分類圖）分出「開闊地／森林」，做冬季貼圖、樹的位置、滑道與纜車的最終資料，並和官方數字比對
 # 用法：python3 -I 流程/03_冬季貼圖與圖徵.py <雪場名稱>
 # 讀寫都在 雪場/<雪場名稱>/build/；官方數字、判讀門檻讀 設定.json；OSM 對不上官方的地方寫在 特例.py
 # （特例.py 可以有：features＝改圖徵、courses＝整理滑道、areas＝整塊雪面）。
@@ -18,8 +18,12 @@ m = json.load(open(os.path.join(BUILD, "meta.json")))
 f = json.load(open(os.path.join(BUILD, "osm_圖徵.json")))
 H = np.load(os.path.join(BUILD, "height.npy"))
 XMIN, XMAX, YMIN, YMAX, STEP, PXM = m["XMIN"], m["XMAX"], m["YMIN"], m["YMAX"], m["STEP"], m["PXM"]
-photo = np.asarray(Image.open(os.path.join(BUILD, "空照圖.png")), dtype=np.float32) / 255
-th, tw = photo.shape[:2]
+LC = CFG.get("開闊地判讀", {}).get("方法") == "地表分類"     # 空照不能公開的雪場：不讀空照，改讀公開的地表分類圖（流程/地表分類.py）
+if LC:
+    th, tw = m["tex_h"], m["tex_w"]
+else:
+    photo = np.asarray(Image.open(os.path.join(BUILD, "空照圖.png")), dtype=np.float32) / 255
+    th, tw = photo.shape[:2]
 
 def zat(x, y):
     fx = np.clip((np.asarray(x, float) - XMIN) / STEP, 0, H.shape[1] - 1.001)
@@ -154,8 +158,9 @@ for l in f["lifts"]:
         print("%-10s %8s %9.0f %5s %8.0f %6.0f %5d" % (o[0], "—", L, "—", len2(pts), pts[-1, 2] - pts[0, 2], len(pts) - 2))
 
 # ---------- 開闊地遮罩 ----------
-V = photo.max(-1); S = (V - photo.min(-1)) / np.maximum(V, 1e-3)
-Vb = ndi.gaussian_filter(V, 4); Sb = ndi.gaussian_filter(S, 4)
+if not LC:
+    V = photo.max(-1); S = (V - photo.min(-1)) / np.maximum(V, 1e-3)
+    Vb = ndi.gaussian_filter(V, 4); Sb = ndi.gaussian_filter(S, 4)
 def raster(draw_fn):
     im = Image.new("L", (tw, th), 0); draw_fn(ImageDraw.Draw(im)); return np.asarray(im) > 0
 OPEN = CFG.get("開闊地判讀", {})
@@ -178,7 +183,14 @@ for x0, y0, x1, y1 in OPEN.get("基地區_範圍", []):        # 基地不在哪
 def lines(d, items, w):
     for it in items:
         d.line([P(q) for q in it["pts"]], fill=255, width=w)
-if OPEN.get("方法", "亮度") == "亮度":
+if LC:
+    # 「地表分類」：ESA WorldCover 2021（10 m 一格，CC BY 4.0）。不是樹林的都當開闊地；10 m 的階梯邊先磨圓
+    import 地表分類
+    cls = 地表分類.load(R, m, tw, th)
+    open_ = ndi.gaussian_filter((cls != 地表分類.TREE).astype(np.float32), 5.0 / PXM) > 0.5
+    open_ = ndi.binary_opening(open_, iterations=3)
+    open_ = ndi.binary_closing(open_, iterations=3)
+elif OPEN.get("方法", "亮度") == "亮度":
     # 夏天拍的空照：草地比樹林亮
     open_ = (Vb > TH_OPEN) & bnd | (Vb > TH_BASE) & basezone
     open_ = ndi.binary_opening(open_, iterations=3)
@@ -233,8 +245,11 @@ lift_line = raster(lambda d: lines(d, lifts, 16))
 road_items = [r for r in f["roads"] if r["highway"] in ("secondary", "tertiary", "residential")]
 road = raster(lambda d: lines(d, road_items, 8))
 bld = raster(lambda d: [d.polygon([P(q) for q in b["pts"]], fill=255) for b in f["buildings"]])
-paved = (Sb < 0.07) & (Vb > 0.60) & basezone & ~bld
-paved = ndi.binary_opening(paved, iterations=3)
+if LC:
+    paved = np.zeros((th, tw), bool)                                 # 地表分類圖分不出停車場鋪面
+else:
+    paved = (Sb < 0.07) & (Vb > 0.60) & basezone & ~bld
+    paved = ndi.binary_opening(paved, iterations=3)
 Image.fromarray((open_ * 255).astype(np.uint8)).save(os.path.join(BUILD, "遮罩_開闊地.png"))
 print("\n開闊地 %.2f km²，鋪面 %.3f km²，範圍 %.2f km²" % (open_.sum() * PXM ** 2 / 1e6, paved.sum() * PXM ** 2 / 1e6, tw * th * PXM ** 2 / 1e6))
 
