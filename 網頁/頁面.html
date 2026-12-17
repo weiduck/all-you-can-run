@@ -291,7 +291,8 @@ const SW=surfImg.width,SH=surfImg.height;
 const surfCv=document.createElement('canvas');surfCv.width=SW;surfCv.height=SH;
 const SURF=new Uint8Array(SW*SH);
 {const g=surfCv.getContext('2d',{willReadFrequently:true});g.drawImage(surfImg,0,0);const d=g.getImageData(0,0,SW,SH).data;
- for(let i=0;i<SURF.length;i++){const v=d[i*4];SURF[i]=v<64?0:v<192?1:2;}}
+ for(let i=0;i<SURF.length;i++){const v=d[i*4];SURF[i]=v<64?0:v<192?1:2;}
+ surfCv.width=surfCv.height=0;}   // 讀完就收掉，不佔畫布記憶體
 function surfAt(X,Z){const i=clamp(((X-XMIN)/MW*SW)|0,0,SW-1),j=clamp(((Z-ZMIN)/MH*SH)|0,0,SH-1);return SURF[j*SW+i];}
 
 // ================= 滑道、纜車資料 =================
@@ -341,35 +342,52 @@ const sky=new THREE.Mesh(new THREE.SphereGeometry(20000,24,12),new THREE.ShaderM
 sky.renderOrder=-10;sky.frustumCulled=false;scene.add(sky);
 
 // ---- 地形貼圖：雪面分類＋道路＋樹影 ----
-const TS=2048,texCv=document.createElement('canvas');texCv.width=texCv.height=TS;
-const KX=TS/MW,KZ=TS/MH;
-{const g=texCv.getContext('2d',{willReadFrequently:true});g.imageSmoothingEnabled=true;g.drawImage(surfCv,0,0,TS,TS);
- const id=g.getImageData(0,0,TS,TS),p=id.data;
- for(let i=0;i<p.length;i+=4){const v=p[i]/255;let r,gg,b;
+// 整張在記憶體裡自己算，不用畫布畫。（原本用畫布一次畫幾萬到幾十萬個樹影，Safari／iPad 要十幾秒，瀏覽器會當成繪圖程序當掉、把所有畫布清空，雪面就變全黑。）
+// 座標和畫布一樣：x 往東、y 往南（第 0 列＝最北）；最後寫進貼圖時上下顛倒（貼圖第 0 列＝最南）。
+const TS=2048,KX=TS/MW,KZ=TS/MH,texPx=new Uint8Array(TS*TS*4);
+{const N=TS*TS,GV=[0,128,255],base=new Uint8Array(N);
+ // 雪面分類放大到貼圖大小（相鄰四格內插，邊界才會是柔的）
+ for(let y=0;y<TS;y++){const fy=clamp((y+0.5)*SH/TS-0.5,0,SH-1),j0=fy|0,j1=Math.min(SH-1,j0+1),ty=fy-j0;
+   for(let x=0;x<TS;x++){const fx=clamp((x+0.5)*SW/TS-0.5,0,SW-1),i0=fx|0,i1=Math.min(SW-1,i0+1),tx=fx-i0;
+     base[y*TS+x]=lerp(lerp(GV[SURF[j0*SW+i0]],GV[SURF[j0*SW+i1]],tx),lerp(GV[SURF[j1*SW+i0]],GV[SURF[j1*SW+i1]],tx),ty)+0.5;}}
+ // 道路：離線段中心多遠就蓋多少（圓頭、邊緣柔化），同一格取最大
+ const road=new Uint8Array(N),hw=2.5*KX;
+ for(const r of D.roads)for(let i=2;i<r.length;i+=2){const ax=(r[i-2]-XMIN)*KX,ay=(YMAX-r[i-1])*KZ,bx=(r[i]-XMIN)*KX,by=(YMAX-r[i+1])*KZ,ex=bx-ax,ey=by-ay,L2=ex*ex+ey*ey||1e-9;
+   const x0=Math.max(0,Math.floor(Math.min(ax,bx)-hw-1)),x1=Math.min(TS-1,Math.ceil(Math.max(ax,bx)+hw+1)),y0=Math.max(0,Math.floor(Math.min(ay,by)-hw-1)),y1=Math.min(TS-1,Math.ceil(Math.max(ay,by)+hw+1));
+   for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){const px=x+0.5-ax,py=y+0.5-ay,t=clamp((px*ex+py*ey)/L2,0,1),c=hw+0.5-Math.hypot(px-ex*t,py-ey*t);
+     if(c>0){const v=c>=1?255:(c*255)|0,o=y*TS+x;if(v>road[o])road[o]=v;}}}
+ // 樹影：太陽在東南方，影子往西北倒。每 1500 棵一批：同一批疊在一起只算一次，不同批才會疊深（和原本用畫布畫的結果一樣）
+ const sh=Math.hypot(SUN.x,SUN.z),sdx=-SUN.x/sh,sdz=-SUN.z/sh,klen=sh/SUN.y,rot=Math.atan2(sdz*KZ,sdx*KX),cr=Math.cos(rot),sr=Math.sin(rot);
+ const T=new Float32Array(N).fill(1),cb=new Uint8Array(N),sb=new Uint16Array(N),SA=0.30/255;
+ for(let i=0;i<NT;i++){const B=((i/1500)|0)+1,len=Math.min(tHh[i]*klen,24),cx=(tX[i]+sdx*len*0.5-XMIN)*KX,cy=(tZ[i]+sdz*len*0.5-ZMIN)*KZ,rx=len*0.5*KX,ry=Math.max(1.1,tR[i]*0.75*KX);
+   const ex=Math.sqrt(rx*rx*cr*cr+ry*ry*sr*sr)+1,ey=Math.sqrt(rx*rx*sr*sr+ry*ry*cr*cr)+1,irx2=1/(rx*rx),iry2=1/(ry*ry);
+   const x0=Math.max(0,Math.floor(cx-ex)),x1=Math.min(TS-1,Math.ceil(cx+ex)),y0=Math.max(0,Math.floor(cy-ey)),y1=Math.min(TS-1,Math.ceil(cy+ey));
+   for(let y=y0;y<=y1;y++)for(let x=x0;x<=x1;x++){const dx=x+0.5-cx,dy=y+0.5-cy,u=dx*cr+dy*sr,v=dy*cr-dx*sr,q2=u*u*irx2+v*v*iry2;
+     let c;if(q2<1e-6)c=1;else{const q=Math.sqrt(q2);c=(1-q)*q/Math.sqrt(u*u*irx2*irx2+v*v*iry2*iry2)+0.5;}   // 離橢圓邊緣大約幾個像素
+     if(c<=0)continue;const cv=c>=1?255:(c*255)|0,o=y*TS+x;
+     if(sb[o]!==B){if(sb[o])T[o]*=1-SA*cb[o];sb[o]=B;cb[o]=cv;}else if(cv>cb[o])cb[o]=cv;}}
+ // 合起來：雪面顏色 → 蓋道路 → 蓋樹影
+ for(let y=0;y<TS;y++)for(let x=0;x<TS;x++){const m=y*TS+x,o=((TS-1-y)*TS+x)*4,v=base[m]/255;let r,gg,b;
    if(v<0.5){const t=v*2;r=lerp(208,252,t);gg=lerp(219,253,t);b=lerp(236,255,t);}else{const t=v*2-1;r=lerp(252,243,t);gg=lerp(253,247,t);b=lerp(255,253,t);}
-   p[i]=r;p[i+1]=gg;p[i+2]=b;p[i+3]=255;}
- g.putImageData(id,0,0);
- g.lineCap='round';g.lineJoin='round';g.strokeStyle='rgb(168,176,190)';g.lineWidth=5*KX;
- for(const r of D.roads){g.beginPath();for(let i=0;i<r.length;i+=2){const x=(r[i]-XMIN)*KX,y=(YMAX-r[i+1])*KZ;i?g.lineTo(x,y):g.moveTo(x,y);}g.stroke();}
- // 樹影：太陽在東南方，影子往西北倒
- const sh=Math.hypot(SUN.x,SUN.z),sdx=-SUN.x/sh,sdz=-SUN.z/sh,klen=sh/SUN.y,rot=Math.atan2(sdz*KZ,sdx*KX);
- g.fillStyle='rgba(88,112,165,0.30)';g.beginPath();
- for(let i=0;i<NT;i++){const len=Math.min(tHh[i]*klen,24),cx=(tX[i]+sdx*len*0.5-XMIN)*KX,cy=(tZ[i]+sdz*len*0.5-ZMIN)*KZ,rx=len*0.5*KX,ry=Math.max(1.1,tR[i]*0.75*KX);
-   g.moveTo(cx+rx*Math.cos(rot),cy+rx*Math.sin(rot));g.ellipse(cx,cy,rx,ry,rot,0,6.2832);
-   if(i%1500===1499){g.fill();g.beginPath();}}
- g.fill();}
-const terrTex=new THREE.CanvasTexture(texCv);terrTex.colorSpace=THREE.SRGBColorSpace;terrTex.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());
+   if(road[m]){const a=road[m]/255;r=lerp(r,168,a);gg=lerp(gg,176,a);b=lerp(b,190,a);}
+   if(sb[m]){const t=T[m]*(1-SA*cb[m]);r=88+(r-88)*t;gg=112+(gg-112)*t;b=165+(b-165)*t;}
+   texPx[o]=r+0.5;texPx[o+1]=gg+0.5;texPx[o+2]=b+0.5;texPx[o+3]=255;}}
+// 貼圖直接用記憶體裡的像素：繪圖環境被系統收走再還回來時，可以原樣重傳
+function pxTex(px,w,h){const t=new THREE.DataTexture(px,w,h,THREE.RGBAFormat);t.magFilter=THREE.LinearFilter;t.minFilter=THREE.LinearMipmapLinearFilter;t.generateMipmaps=true;t.needsUpdate=true;return t;}
+// 用畫布畫的小圖（牌子、雪花）：畫完就把像素抄出來（上下顛倒放）、畫布收掉
+function cvTex(c){const w=c.width,h=c.height,d=c.getContext('2d').getImageData(0,0,w,h).data,px=new Uint8Array(w*h*4);
+  for(let y=0;y<h;y++)px.set(d.subarray((h-1-y)*w*4,(h-y)*w*4),y*w*4);c.width=c.height=0;return pxTex(px,w,h);}
+const terrTex=pxTex(texPx,TS,TS);terrTex.colorSpace=THREE.SRGBColorSpace;terrTex.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());
 // 近看的雪粒細節（可接續的雜訊）
-const detCv=document.createElement('canvas');detCv.width=detCv.height=256;
-{const g=detCv.getContext('2d'),id=g.createImageData(256,256),p=id.data;
+const detPx=new Uint8Array(256*256*4);
+{const p=detPx;
  const pn=(x,y,per,seed)=>{const i=Math.floor(x),j=Math.floor(y),fx=x-i,fy=y-j,u=fx*fx*(3-2*fx),v=fy*fy*(3-2*fy),h=(a,b)=>hash2(((a%per)+per)%per+seed,((b%per)+per)%per-seed);
    return lerp(lerp(h(i,j),h(i+1,j),u),lerp(h(i,j+1),h(i+1,j+1),u),v);};
- for(let y=0;y<256;y++)for(let x=0;x<256;x++){const o=(y*256+x)*4;
+ for(let y=0;y<256;y++)for(let x=0;x<256;x++){const o=((255-y)*256+x)*4;
    p[o]=255*clamp(0.5*pn(x/8,y/8,32,11)+0.3*pn(x/4,y/4,64,23)+0.2*hash2(x,y),0,1);
    p[o+1]=255*clamp(0.6*pn(x/32,y/32,8,41)+0.4*pn(x/16,y/16,16,57),0,1);
-   p[o+2]=255*hash2(x+311,y+97);p[o+3]=255;}
- g.putImageData(id,0,0);}
-const detTex=new THREE.CanvasTexture(detCv);detTex.wrapS=detTex.wrapT=THREE.RepeatWrapping;
+   p[o+2]=255*hash2(x+311,y+97);p[o+3]=255;}}
+const detTex=pxTex(detPx,256,256);detTex.wrapS=detTex.wrapT=THREE.RepeatWrapping;
 const terrMat=new THREE.MeshLambertMaterial({map:terrTex});
 terrMat.onBeforeCompile=sh=>{sh.uniforms.detailMap={value:detTex};
   sh.vertexShader=sh.vertexShader.replace('#include <common>','#include <common>\nvarying vec2 vWxz;').replace('#include <begin_vertex>','#include <begin_vertex>\nvWxz=position.xz;');
@@ -498,7 +516,7 @@ function updateCarriers(t){for(const c of carriers){const l=c.l,loop=2*l.total;f
 function label(text,color,w){const c=document.createElement('canvas');c.width=512;c.height=112;const g=c.getContext('2d');
   g.fillStyle=color;g.beginPath();const r=26;g.moveTo(r,6);g.lineTo(512-r,6);g.quadraticCurveTo(506,6,506,6+r);g.lineTo(506,106-r);g.quadraticCurveTo(506,106,506-r,106);g.lineTo(r,106);g.quadraticCurveTo(6,106,6,106-r);g.lineTo(6,6+r);g.quadraticCurveTo(6,6,r,6);g.fill();
   g.strokeStyle='#fff';g.lineWidth=6;g.stroke();g.fillStyle='#fff';g.font='700 54px -apple-system,"PingFang TC","Noto Sans TC",sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText(text,256,58,480);
-  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;const s=new THREE.Sprite(new THREE.SpriteMaterial({map:t,depthWrite:false}));s.scale.set(w,w*112/512,1);return s;}
+  const t=cvTex(c);t.colorSpace=THREE.SRGBColorSpace;const s=new THREE.Sprite(new THREE.SpriteMaterial({map:t,depthWrite:false}));s.scale.set(w,w*112/512,1);return s;}
 let peakSp=null;
 {const pm=new THREE.MeshLambertMaterial({color:0x4a5361});
  courses.forEach((c,ci)=>{if(c.sub||c.total<MINSIGN)return;const k=Math.min(2,c.n-2);let dx=c.x[k+1]-c.x[k],dz=c.z[k+1]-c.z[k];const L=Math.hypot(dx,dz);dx/=L;dz/=L;
@@ -570,7 +588,7 @@ const blob=new THREE.Mesh(new THREE.CircleGeometry(0.62,20).rotateX(-Math.PI/2),
 const NP=700,pPos=new Float32Array(NP*3).fill(-1e5),pVel=new Float32Array(NP*3),pLife=new Float32Array(NP);let pNext=0;
 const pGeo=new THREE.BufferGeometry();pGeo.setAttribute('position',new THREE.BufferAttribute(pPos,3));
 {const c=document.createElement('canvas');c.width=c.height=32;const g=c.getContext('2d'),gr=g.createRadialGradient(16,16,0,16,16,16);gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(0.5,'rgba(255,255,255,.75)');gr.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=gr;g.fillRect(0,0,32,32);
- var puff=new THREE.Points(pGeo,new THREE.PointsMaterial({size:0.4,map:new THREE.CanvasTexture(c),transparent:true,depthWrite:false,opacity:0.9,sizeAttenuation:true}));puff.frustumCulled=false;scene.add(puff);}
+ var puff=new THREE.Points(pGeo,new THREE.PointsMaterial({size:0.4,map:cvTex(c),transparent:true,depthWrite:false,opacity:0.9,sizeAttenuation:true}));puff.frustumCulled=false;scene.add(puff);}
 function emit(x,y,z,vx,vy,vz,life){const i=pNext;pNext=(pNext+1)%NP;pPos[i*3]=x;pPos[i*3+1]=y;pPos[i*3+2]=z;pVel[i*3]=vx;pVel[i*3+1]=vy;pVel[i*3+2]=vz;pLife[i]=life;}
 function updParticles(dt){for(let i=0;i<NP;i++){if(pLife[i]<=0)continue;pLife[i]-=dt;if(pLife[i]<=0){pPos[i*3+1]=-1e5;continue;}pVel[i*3+1]-=6*dt;const k=1-1.5*dt;pVel[i*3]*=k;pVel[i*3+2]*=k;pPos[i*3]+=pVel[i*3]*dt;pPos[i*3+1]+=pVel[i*3+1]*dt;pPos[i*3+2]+=pVel[i*3+2]*dt;}pGeo.attributes.position.needsUpdate=true;}
 function burst(n,pw){for(let i=0;i<n;i++){const a=Math.random()*6.283,r=pw*(0.4+Math.random());emit(P.x+(Math.random()-.5)*0.8,P.y+0.1,P.z+(Math.random()-.5)*0.8,V.x*0.4+Math.cos(a)*r,1+Math.random()*pw,V.z*0.4+Math.sin(a)*r,0.5+Math.random()*0.5);}}
