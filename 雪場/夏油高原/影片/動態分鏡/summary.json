@@ -1,0 +1,920 @@
+{
+ "started": "2026-12-15 05:26:31",
+ "ok": true,
+ "kind": "animatic",
+ "scale": 50,
+ "eevee_samples": 16,
+ "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+ "cpu": "2\nMem:              12           1           8           0           3          11",
+ "blender_build": "5.2.2",
+ "install_sec": 34.5,
+ "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+ "probe": {
+  "rc": 0,
+  "renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+  "gpu_monitor": {
+   "util_max": 0,
+   "mem_max_mib": 144,
+   "mem_start_mib": 0,
+   "samples": 24,
+   "busy": 0
+  },
+  "result": {
+   "shot": "S1",
+   "engine": "eevee",
+   "device": "EEVEE",
+   "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+   "blender": "5.2.2 LTS",
+   "fps": 30,
+   "res": [
+    960,
+    540
+   ],
+   "frames": 2,
+   "wanted": 2,
+   "first": 1,
+   "samples": 16,
+   "sec": 0.8,
+   "per_frame": 0.38,
+   "lum": [
+    0.749,
+    0.647
+   ],
+   "bench": {
+    "0": 69.13,
+    "lum0": 0.749,
+    "1": 0.39,
+    "lum1": 0.749
+   },
+   "setup_sec": 0.1,
+   "total_sec": 70.4
+  },
+  "tail": []
+ },
+ "seconds": 1720.4,
+ "animatic": {
+  "shots": {
+   "S1": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "wanted": 240,
+    "gpu_monitor": {
+     "util_max": 48,
+     "mem_max_mib": 1238,
+     "mem_start_mib": 0,
+     "samples": 28,
+     "busy": 19
+    },
+    "wall_sec": 87.2,
+    "result": {
+     "shot": "S1",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      960,
+      540
+     ],
+     "frames": 240,
+     "wanted": 240,
+     "first": 1,
+     "samples": 16,
+     "sec": 83.6,
+     "per_frame": 0.35,
+     "lum": [
+      0.749,
+      0.646,
+      0.621
+     ],
+     "bench": {
+      "0": 1.47,
+      "lum0": 0.749,
+      "1": 0.41,
+      "lum1": 0.749
+     },
+     "setup_sec": 0.0,
+     "total_sec": 85.6
+    },
+    "rendered": 240,
+    "filled": 0,
+    "short": false
+   },
+   "S2": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "wanted": 300,
+    "gpu_monitor": {
+     "util_max": 83,
+     "mem_max_mib": 1288,
+     "mem_start_mib": 0,
+     "samples": 44,
+     "busy": 28
+    },
+    "wall_sec": 136.4,
+    "result": {
+     "shot": "S2",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      960,
+      540
+     ],
+     "frames": 300,
+     "wanted": 300,
+     "first": 1,
+     "samples": 16,
+     "sec": 132.9,
+     "per_frame": 0.44,
+     "lum": [
+      0.621,
+      0.621,
+      0.622
+     ],
+     "bench": {
+      "0": 1.48,
+      "lum0": 0.621,
+      "1": 0.4,
+      "lum1": 0.621
+     },
+     "setup_sec": 0.1,
+     "total_sec": 134.9
+    },
+    "rendered": 300,
+    "filled": 0,
+    "short": false
+   },
+   "S3": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "wanted": 300,
+    "gpu_monitor": {
+     "util_max": 71,
+     "mem_max_mib": 1243,
+     "mem_start_mib": 0,
+     "samples": 39,
+     "busy": 25
+    },
+    "wall_sec": 121.4,
+    "result": {
+     "shot": "S3",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      960,
+      540
+     ],
+     "frames": 300,
+     "wanted": 300,
+     "first": 1,
+     "samples": 16,
+     "sec": 116.3,
+     "per_frame": 0.39,
+     "lum": [
+      0.622,
+      0.609,
+      0.6
+     ],
+     "bench": {
+      "0": 2.51,
+      "lum0": 0.622,
+      "1": 0.58,
+      "lum1": 0.622
+     },
+     "setup_sec": 0.1,
+     "total_sec": 119.6
+    },
+    "rendered": 300,
+    "filled": 0,
+    "short": false
+   },
+   "S4": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "wanted": 360,
+    "gpu_monitor": {
+     "util_max": 68,
+     "mem_max_mib": 1238,
+     "mem_start_mib": 0,
+     "samples": 47,
+     "busy": 32
+    },
+    "wall_sec": 143.4,
+    "result": {
+     "shot": "S4",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      960,
+      540
+     ],
+     "frames": 360,
+     "wanted": 360,
+     "first": 1,
+     "samples": 16,
+     "sec": 139.8,
+     "per_frame": 0.39,
+     "lum": [
+      0.566,
+      0.516,
+      0.493
+     ],
+     "bench": {
+      "0": 1.53,
+      "lum0": 0.566,
+      "1": 0.45,
+      "lum1": 0.566
+     },
+     "setup_sec": 0.1,
+     "total_sec": 141.9
+    },
+    "rendered": 360,
+    "filled": 0,
+    "short": false
+   },
+   "S5": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "wanted": 300,
+    "gpu_monitor": {
+     "util_max": 63,
+     "mem_max_mib": 1238,
+     "mem_start_mib": 0,
+     "samples": 39,
+     "busy": 30
+    },
+    "wall_sec": 121.6,
+    "result": {
+     "shot": "S5",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      960,
+      540
+     ],
+     "frames": 300,
+     "wanted": 300,
+     "first": 1,
+     "samples": 16,
+     "sec": 117.9,
+     "per_frame": 0.39,
+     "lum": [
+      0.532,
+      0.544,
+      0.535
+     ],
+     "bench": {
+      "0": 1.54,
+      "lum0": 0.532,
+      "1": 0.45,
+      "lum1": 0.532
+     },
+     "setup_sec": 0.1,
+     "total_sec": 120.0
+    },
+    "rendered": 300,
+    "filled": 0,
+    "short": false
+   },
+   "S6": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "wanted": 300,
+    "gpu_monitor": {
+     "util_max": 49,
+     "mem_max_mib": 1238,
+     "mem_start_mib": 0,
+     "samples": 38,
+     "busy": 22
+    },
+    "wall_sec": 115.6,
+    "result": {
+     "shot": "S6",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      960,
+      540
+     ],
+     "frames": 300,
+     "wanted": 300,
+     "first": 1,
+     "samples": 16,
+     "sec": 110.5,
+     "per_frame": 0.37,
+     "lum": [
+      0.535,
+      0.543,
+      0.552
+     ],
+     "bench": {
+      "0": 2.28,
+      "lum0": 0.535,
+      "1": 0.53,
+      "lum1": 0.535
+     },
+     "setup_sec": 0.1,
+     "total_sec": 113.5
+    },
+    "rendered": 300,
+    "filled": 0,
+    "short": false
+   },
+   "S7": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "wanted": 540,
+    "gpu_monitor": {
+     "util_max": 78,
+     "mem_max_mib": 1238,
+     "mem_start_mib": 0,
+     "samples": 72,
+     "busy": 49
+    },
+    "wall_sec": 221.1,
+    "result": {
+     "shot": "S7",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      960,
+      540
+     ],
+     "frames": 540,
+     "wanted": 540,
+     "first": 1,
+     "samples": 16,
+     "sec": 215.9,
+     "per_frame": 0.4,
+     "lum": [
+      0.614,
+      0.583,
+      0.61
+     ],
+     "bench": {
+      "0": 2.41,
+      "lum0": 0.614,
+      "1": 0.55,
+      "lum1": 0.614
+     },
+     "setup_sec": 0.2,
+     "total_sec": 219.2
+    },
+    "rendered": 540,
+    "filled": 0,
+    "short": false
+   },
+   "S8": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "wanted": 240,
+    "gpu_monitor": {
+     "util_max": 63,
+     "mem_max_mib": 1238,
+     "mem_start_mib": 0,
+     "samples": 30,
+     "busy": 20
+    },
+    "wall_sec": 93.8,
+    "result": {
+     "shot": "S8",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      960,
+      540
+     ],
+     "frames": 240,
+     "wanted": 240,
+     "first": 1,
+     "samples": 16,
+     "sec": 90.2,
+     "per_frame": 0.38,
+     "lum": [
+      0.6,
+      0.576,
+      0.507
+     ],
+     "bench": {
+      "0": 1.53,
+      "lum0": 0.6,
+      "1": 0.43,
+      "lum1": 0.6
+     },
+     "setup_sec": 0.0,
+     "total_sec": 92.3
+    },
+    "rendered": 240,
+    "filled": 0,
+    "short": false
+   },
+   "S9A": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "wanted": 240,
+    "gpu_monitor": {
+     "util_max": 53,
+     "mem_max_mib": 1238,
+     "mem_start_mib": 0,
+     "samples": 30,
+     "busy": 23
+    },
+    "wall_sec": 91.5,
+    "result": {
+     "shot": "S9A",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      960,
+      540
+     ],
+     "frames": 240,
+     "wanted": 240,
+     "first": 1,
+     "samples": 16,
+     "sec": 87.0,
+     "per_frame": 0.36,
+     "lum": [
+      0.617,
+      0.622,
+      0.628
+     ],
+     "bench": {
+      "0": 1.72,
+      "lum0": 0.617,
+      "1": 0.42,
+      "lum1": 0.617
+     },
+     "setup_sec": 0.1,
+     "total_sec": 89.3
+    },
+    "rendered": 240,
+    "filled": 0,
+    "short": false
+   },
+   "S9B": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "wanted": 240,
+    "gpu_monitor": {
+     "util_max": 40,
+     "mem_max_mib": 1157,
+     "mem_start_mib": 0,
+     "samples": 22,
+     "busy": 16
+    },
+    "wall_sec": 69.4,
+    "result": {
+     "shot": "S9B",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      960,
+      540
+     ],
+     "frames": 240,
+     "wanted": 240,
+     "first": 1,
+     "samples": 16,
+     "sec": 65.0,
+     "per_frame": 0.27,
+     "lum": [
+      0.494,
+      0.504,
+      0.513
+     ],
+     "bench": {
+      "0": 1.9,
+      "lum0": 0.494,
+      "1": 0.34,
+      "lum1": 0.494
+     },
+     "setup_sec": 0.1,
+     "total_sec": 67.4
+    },
+    "rendered": 240,
+    "filled": 0,
+    "short": false
+   }
+  },
+  "segments": {
+   "S1": {
+    "file": "seg_S1.mp4",
+    "bytes": 1719644,
+    "sec": 5.9,
+    "note": ""
+   },
+   "S2": {
+    "file": "seg_S2.mp4",
+    "bytes": 2446617,
+    "sec": 6.9,
+    "note": ""
+   },
+   "S3": {
+    "file": "seg_S3.mp4",
+    "bytes": 2871318,
+    "sec": 8.4,
+    "note": ""
+   },
+   "S4": {
+    "file": "seg_S4.mp4",
+    "bytes": 3982280,
+    "sec": 11.0,
+    "note": ""
+   },
+   "S5": {
+    "file": "seg_S5.mp4",
+    "bytes": 2491537,
+    "sec": 7.2,
+    "note": ""
+   },
+   "S6": {
+    "file": "seg_S6.mp4",
+    "bytes": 2427763,
+    "sec": 6.8,
+    "note": ""
+   },
+   "S7": {
+    "file": "seg_S7.mp4",
+    "bytes": 8205423,
+    "sec": 16.6,
+    "note": ""
+   },
+   "S8": {
+    "file": "seg_S8.mp4",
+    "bytes": 3919810,
+    "sec": 7.1,
+    "note": ""
+   },
+   "S9": {
+    "file": "seg_S9.mp4",
+    "bytes": 1447766,
+    "sec": 82.2,
+    "note": ""
+   }
+  },
+  "gpu_util_max": 83,
+  "gpu_mem_max_mib": 1288,
+  "video": {
+   "file": "geto_animatic.mp4",
+   "bytes": 29505714,
+   "probe": {
+    "width": "960",
+    "height": "540",
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "nb_read_frames": "2820",
+    "duration": "94.000000",
+    "size": "29505714"
+   }
+  },
+  "frames_in_film": 2820,
+  "frames_rendered": 3060,
+  "render_sec": 1159.1,
+  "per_frame_avg": 0.379,
+  "wall_sec": 1361.8,
+  "any_step": false,
+  "any_short": false
+ },
+ "compare": [
+  {
+   "shot": "S4",
+   "engine": "eevee",
+   "rc": 0,
+   "gpu_monitor": {
+    "util_max": 81,
+    "mem_max_mib": 1442,
+    "mem_start_mib": 0,
+    "samples": 2,
+    "busy": 2
+   },
+   "wall_sec": 7.6,
+   "result": {
+    "shot": "S4",
+    "engine": "eevee",
+    "device": "EEVEE",
+    "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+    "blender": "5.2.2 LTS",
+    "fps": 30,
+    "res": [
+     1920,
+     1080
+    ],
+    "frames": 3,
+    "wanted": 3,
+    "first": 60,
+    "samples": 32,
+    "sec": 2.9,
+    "per_frame": 0.96,
+    "lum": [
+     0.475,
+     0.517,
+     0.492
+    ],
+    "bench": {
+     "0": 2.03,
+     "lum0": 0.475,
+     "1": 0.91,
+     "lum1": 0.475
+    },
+    "setup_sec": 0.1,
+    "total_sec": 6.1
+   },
+   "tail": [],
+   "files": [
+    "cmp_S4_0060_eevee.jpg",
+    "cmp_S4_0180_eevee.jpg",
+    "cmp_S4_0300_eevee.jpg"
+   ]
+  },
+  {
+   "shot": "S4",
+   "engine": "cycles",
+   "rc": 0,
+   "gpu_monitor": {
+    "util_max": 99,
+    "mem_max_mib": 1833,
+    "mem_start_mib": 0,
+    "samples": 24,
+    "busy": 8
+   },
+   "wall_sec": 74.4,
+   "result": {
+    "shot": "S4",
+    "engine": "cycles",
+    "device": "OPTIX:Tesla T4",
+    "gpu_renderer": "",
+    "blender": "5.2.2 LTS",
+    "fps": 30,
+    "res": [
+     1920,
+     1080
+    ],
+    "frames": 3,
+    "wanted": 3,
+    "first": 60,
+    "samples": 64,
+    "sec": 16.0,
+    "per_frame": 5.33,
+    "lum": [
+     0.458,
+     0.507,
+     0.479
+    ],
+    "bench": {
+     "0": 50.41,
+     "lum0": 0.458,
+     "1": 6.02,
+     "lum1": 0.458
+    },
+    "setup_sec": 0.2,
+    "total_sec": 72.9
+   },
+   "tail": [],
+   "files": [
+    "cmp_S4_0060_cycles.jpg",
+    "cmp_S4_0180_cycles.jpg",
+    "cmp_S4_0300_cycles.jpg"
+   ]
+  },
+  {
+   "shot": "S7",
+   "engine": "eevee",
+   "rc": 0,
+   "gpu_monitor": {
+    "util_max": 63,
+    "mem_max_mib": 1443,
+    "mem_start_mib": 0,
+    "samples": 2,
+    "busy": 2
+   },
+   "wall_sec": 7.9,
+   "result": {
+    "shot": "S7",
+    "engine": "eevee",
+    "device": "EEVEE",
+    "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+    "blender": "5.2.2 LTS",
+    "fps": 30,
+    "res": [
+     1920,
+     1080
+    ],
+    "frames": 3,
+    "wanted": 3,
+    "first": 100,
+    "samples": 32,
+    "sec": 2.9,
+    "per_frame": 0.98,
+    "lum": [
+     0.568,
+     0.583,
+     0.521
+    ],
+    "bench": {
+     "0": 2.02,
+     "lum0": 0.568,
+     "1": 0.92,
+     "lum1": 0.568
+    },
+    "setup_sec": 0.2,
+    "total_sec": 6.2
+   },
+   "tail": [],
+   "files": [
+    "cmp_S7_0100_eevee.jpg",
+    "cmp_S7_0270_eevee.jpg",
+    "cmp_S7_0440_eevee.jpg"
+   ]
+  },
+  {
+   "shot": "S7",
+   "engine": "cycles",
+   "rc": 0,
+   "gpu_monitor": {
+    "util_max": 99,
+    "mem_max_mib": 1787,
+    "mem_start_mib": 0,
+    "samples": 22,
+    "busy": 8
+   },
+   "wall_sec": 69.3,
+   "result": {
+    "shot": "S7",
+    "engine": "cycles",
+    "device": "OPTIX:Tesla T4",
+    "gpu_renderer": "",
+    "blender": "5.2.2 LTS",
+    "fps": 30,
+    "res": [
+     1920,
+     1080
+    ],
+    "frames": 3,
+    "wanted": 3,
+    "first": 100,
+    "samples": 64,
+    "sec": 16.7,
+    "per_frame": 5.58,
+    "lum": [
+     0.552,
+     0.57,
+     0.495
+    ],
+    "bench": {
+     "0": 44.47,
+     "lum0": 0.552,
+     "1": 5.5,
+     "lum1": 0.552
+    },
+    "setup_sec": 0.3,
+    "total_sec": 67.3
+   },
+   "tail": [],
+   "files": [
+    "cmp_S7_0100_cycles.jpg",
+    "cmp_S7_0270_cycles.jpg",
+    "cmp_S7_0440_cycles.jpg"
+   ]
+  },
+  {
+   "shot": "S8",
+   "engine": "eevee",
+   "rc": 0,
+   "gpu_monitor": {
+    "util_max": 94,
+    "mem_max_mib": 1442,
+    "mem_start_mib": 0,
+    "samples": 2,
+    "busy": 2
+   },
+   "wall_sec": 7.9,
+   "result": {
+    "shot": "S8",
+    "engine": "eevee",
+    "device": "EEVEE",
+    "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+    "blender": "5.2.2 LTS",
+    "fps": 30,
+    "res": [
+     1920,
+     1080
+    ],
+    "frames": 3,
+    "wanted": 3,
+    "first": 40,
+    "samples": 32,
+    "sec": 3.1,
+    "per_frame": 1.04,
+    "lum": [
+     0.603,
+     0.575,
+     0.506
+    ],
+    "bench": {
+     "0": 2.06,
+     "lum0": 0.603,
+     "1": 0.97,
+     "lum1": 0.603
+    },
+    "setup_sec": 0.0,
+    "total_sec": 6.4
+   },
+   "tail": [],
+   "files": [
+    "cmp_S8_0040_eevee.jpg",
+    "cmp_S8_0120_eevee.jpg",
+    "cmp_S8_0200_eevee.jpg"
+   ]
+  },
+  {
+   "shot": "S8",
+   "engine": "cycles",
+   "rc": 0,
+   "gpu_monitor": {
+    "util_max": 99,
+    "mem_max_mib": 1833,
+    "mem_start_mib": 0,
+    "samples": 24,
+    "busy": 8
+   },
+   "wall_sec": 75.3,
+   "result": {
+    "shot": "S8",
+    "engine": "cycles",
+    "device": "OPTIX:Tesla T4",
+    "gpu_renderer": "",
+    "blender": "5.2.2 LTS",
+    "fps": 30,
+    "res": [
+     1920,
+     1080
+    ],
+    "frames": 3,
+    "wanted": 3,
+    "first": 40,
+    "samples": 64,
+    "sec": 19.4,
+    "per_frame": 6.46,
+    "lum": [
+     0.585,
+     0.558,
+     0.484
+    ],
+    "bench": {
+     "0": 47.12,
+     "lum0": 0.584,
+     "1": 6.38,
+     "lum1": 0.585
+    },
+    "setup_sec": 0.2,
+    "total_sec": 73.3
+   },
+   "tail": [],
+   "files": [
+    "cmp_S8_0040_cycles.jpg",
+    "cmp_S8_0120_cycles.jpg",
+    "cmp_S8_0200_cycles.jpg"
+   ]
+  }
+ ],
+ "finished": "2026-12-15 05:55:11"
+}

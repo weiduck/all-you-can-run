@@ -1,0 +1,3 @@
+{"kind": "finalA", "note": "正式片前半：S1 到 S5（1,500 格），1080p、近景補強、乾淨畫面不疊字；算不完的段落會寫進 not_done",
+ "scale": 100, "eevee_samples": 32, "polish": true, "shots": ["S1", "S2", "S3", "S4", "S5"], "ranges": {},
+ "overlays": false, "allow_step": false, "concat": false, "compare": false, "stills": true, "crf": 14, "preset": "veryfast"}

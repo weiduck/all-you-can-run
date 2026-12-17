@@ -1,0 +1,4 @@
+{"kind": "polishtest", "note": "近景補強在雲端的試算：1080p、每段只算連續 30 到 45 格，量每格幾秒、看會不會閃",
+ "scale": 100, "eevee_samples": 32, "polish": true, "shots": ["S1", "S2", "S4", "S7", "S8"],
+ "ranges": {"S1": [100, 129], "S2": [150, 179], "S4": [160, 204], "S7": [250, 294], "S8": [100, 129]},
+ "overlays": false, "allow_step": false, "concat": true, "compare": false, "stills": true, "crf": 14, "preset": "veryfast"}

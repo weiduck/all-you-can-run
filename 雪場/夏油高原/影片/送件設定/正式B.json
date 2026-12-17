@@ -1,0 +1,3 @@
+{"kind": "finalB", "note": "正式片後半：S6 到 S9（1,560 格；S9 冬夏兩段在雲端溶接成一段），其餘同正式A",
+ "scale": 100, "eevee_samples": 32, "polish": true, "shots": ["S6", "S7", "S8", "S9A", "S9B"], "ranges": {},
+ "overlays": false, "allow_step": false, "concat": false, "compare": false, "stills": true, "crf": 14, "preset": "veryfast"}

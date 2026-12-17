@@ -1,0 +1,167 @@
+{
+ "started": "2026-12-15 04:34:41",
+ "ok": true,
+ "shot": "S1",
+ "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+ "cpu": "2\nMem:              12           1           8           0           3          11",
+ "blender_build": "5.2.2",
+ "install_sec": 34.2,
+ "cycles": {
+  "rc": 0,
+  "gpu_monitor": {
+   "util_max": 100,
+   "mem_max_mib": 1835,
+   "mem_start_mib": 0,
+   "samples": 334,
+   "busy": 284
+  },
+  "wall_sec": 1017.8,
+  "result": {
+   "shot": "S1",
+   "engine": "cycles",
+   "device": "OPTIX:Tesla T4",
+   "gpu_renderer": "",
+   "blender": "5.2.2 LTS",
+   "fps": 30,
+   "res": [
+    1920,
+    1080
+   ],
+   "frames": 240,
+   "wanted": 240,
+   "first": 1,
+   "samples": 64,
+   "sec": 959.2,
+   "per_frame": 4.0,
+   "lum": [
+    0.734,
+    0.624,
+    0.593
+   ],
+   "bench": {
+    "0": 49.87,
+    "lum0": 0.734,
+    "1": 3.36,
+    "lum1": 0.734
+   },
+   "setup_sec": 0.3,
+   "total_sec": 1013.0
+  },
+  "video": {
+   "plain": {
+    "file": "geto_S1_cycles.mp4",
+    "bytes": 13939714
+   },
+   "titled": {
+    "file": "geto_S1_cycles_titled.mp4",
+    "bytes": 13933407
+   }
+  },
+  "encode_sec": 99.7
+ },
+ "seconds": 1530.7,
+ "eevee": {
+  "libs": "gbm libcudadebugger.so.1 libcudadebugger.so.580.82.07 libcuda.so libcuda.so.1 libcuda.so.580.82.07 libEGL_nvidia.so.0 libEGL_nvidia.so.580.82.07 libEGL.so libEGL.so.1 libEGL.so.1.1.0 libGLdispatch.so.0 libGLESv1_CM_nvidia.so.1 libGLESv1_CM_nvidia.so.580.82.07 libGLESv1_CM.so libGLESv1_CM.so.1 libGLESv1_CM.so.1.2.0 libGLESv2_nvidia.so.2 libGLESv2_nvidia.so.580.82.07 libGLESv2.so libGLESv2.so.2 libGLESv2.so.2.1.0 libGL.so libGL.so.1 libGL.so.1.7.0 libGLX_indirect.so.0 libGLX_nvidia.so.0 libGLX_nvidia.so.580.82.07 libGLX.so libGLX.so.0 libnvcuvid.so libnvcuvid.so.1 libnvcuvid.so.580.82.07 libnvidia-allocator.so libnvidia-allocator.so.1 libnvidia-allocator.so.580.82.07 libnvidia-api.so.1 libnvidia-cfg.so libnvidia-cfg.so.1 libnvidia-cfg.so.580.82.07 libnvidia-eglcore.so.580.82.07 libnvidia-egl-gbm.so.1 libnvidia-egl-gbm.so.1.1.2 libnvidia-egl-wayland.so.1 libnvidia-egl-wayland.so.1.1.20 libnvidia-egl-xcb.so.1 libnvidia-egl-xcb.so.1.0.3 libnvidia-egl-xlib.so.1 libnvidia-egl-xlib.so.1.0.3 libnvidia-encode.so libnvidia-encode.so.1 libnvidia-encode.so.580.82.07 libnvidia-fbc.so libnvidia-fbc.so.1 libnvidia-fbc.so.580.82.07 libnvidia-glcore.so.580.82.07 libnvidia-glsi.so.580.82.07 libnvidia-glvkspirv.so.580.82.07 libnvidia-gpucomp.so.580.82.07 libnvidia-gtk2.so.580.82.07 libnvidia-gtk3.so.580.82.07 libnvidia-ml.so libnvidia-ml.so.1 libnvidia-ml.so.580.82.07 libnvidia-ngx.so.1 libnvidia-ngx.so.580.82.07 libnvidia-nvvm70.so.4 libnvidia-nvvm.so libnvidia-nvvm.so.4 libnvidia-nvvm.so.580.82.07 libnvidia-opencl.so.1 libnvidia-opencl.so.580.82.07 libnvidia-opticalflow.so libnvidia-opticalflow.so.1 libnvidia-opticalflow.so.580.82.07 libnvidia-pkcs11-openssl3.so.580.82.07 libnvidia-pkcs11.so.580.82.07 libnvidia-present.so.580.82.07 libnvidia-ptxjitcompiler.so libnvidia-ptxjitcompiler.so.1 libnvidia-ptxjitcompiler.so.580.82.07 libnvidia-rtcore.so.580.82.07 libnvidia-sandboxutils.so libnvidia-sandboxutils.so.1 libnvidia-sandboxutils.so.580.82.07 libnvidia-tls.so.580.82.07 libnvidia-vksc-core.so.1 libnvidia-vksc-core.so.580.82.07 libnvidia-wayland-client.so.580.82.07 libnvoptix.so.1 libnvoptix.so.580.82.07 libOpenCL.so libOpenCL.so.1 libOpenCL.so.1.0 libOpenCL.so.1.0.0 libOpenGL.so libOpenGL.so.0 libvdpau_nvidia.so vdpau xorg \n\tlibvulkan.so.1 (libc6,x86-64) => /lib/x86_64-linux-gnu/libvulkan.so.1\nls: cannot access '/usr/share/vulkan/icd.d/': No such file or directory\n/etc/vulkan/icd.d/:\n\n/usr/share/glvnd/egl_vendor.d/:\n50_mesa.json",
+  "tries": [
+   {
+    "name": "opengl_nvidia",
+    "rc": 0,
+    "gpu_monitor": {
+     "util_max": 14,
+     "mem_max_mib": 744,
+     "mem_start_mib": 0,
+     "samples": 24,
+     "busy": 0
+    },
+    "renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+    "uses_gpu": true,
+    "result": {
+     "shot": "S1",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      1920,
+      1080
+     ],
+     "frames": 2,
+     "wanted": 2,
+     "first": 1,
+     "samples": 32,
+     "sec": 1.7,
+     "per_frame": 0.85,
+     "lum": [
+      0.748,
+      0.645
+     ],
+     "bench": {
+      "0": 70.28,
+      "lum0": 0.748,
+      "1": 0.76,
+      "lum1": 0.748
+     },
+     "setup_sec": 0.1,
+     "total_sec": 73.0
+    },
+    "tail": []
+   }
+  ],
+  "chosen": "opengl_nvidia",
+  "probe_per_frame": 0.76,
+  "full": {
+   "rc": 0,
+   "gpu_monitor": {
+    "util_max": 93,
+    "mem_max_mib": 1396,
+    "mem_start_mib": 0,
+    "samples": 67,
+    "busy": 27
+   },
+   "wall_sec": 206.2,
+   "result": {
+    "shot": "S1",
+    "engine": "eevee",
+    "device": "EEVEE",
+    "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+    "blender": "5.2.2 LTS",
+    "fps": 30,
+    "res": [
+     1920,
+     1080
+    ],
+    "frames": 240,
+    "wanted": 240,
+    "first": 1,
+    "samples": 32,
+    "sec": 201.9,
+    "per_frame": 0.84,
+    "lum": [
+     0.748,
+     0.644,
+     0.619
+    ],
+    "bench": {
+     "0": 1.85,
+     "lum0": 0.748,
+     "1": 0.77,
+     "lum1": 0.748
+    },
+    "setup_sec": 0.0,
+    "total_sec": 204.7
+   },
+   "video": {
+    "plain": {
+     "file": "geto_S1_eevee.mp4",
+     "bytes": 12082957
+    },
+    "titled": {
+     "file": "geto_S1_eevee_titled.mp4",
+     "bytes": 12139334
+    }
+   }
+  }
+ },
+ "finished": "2026-12-15 05:00:11"
+}

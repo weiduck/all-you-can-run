@@ -1,0 +1,375 @@
+{
+ "size": [
+  1920,
+  1080
+ ],
+ "total_sec": 94.0,
+ "lead": {
+  "S1": 0.5,
+  "S2": 0.5,
+  "S3": 0.3,
+  "S4": 0.5,
+  "S5": 0.5,
+  "S6": 0.5,
+  "S7": 0.5,
+  "S8": 0.5,
+  "S9": -0.2
+ },
+ "timed": true,
+ "items": [
+  {
+   "file": "fin_000_card.png",
+   "t0": 2.2,
+   "t1": 7.6,
+   "kind": "card",
+   "shot": "S1",
+   "chained": false,
+   "joined": false
+  },
+  {
+   "file": "fin_001_sub.png",
+   "t0": 0.58,
+   "t1": 3.3,
+   "kind": "sub",
+   "shot": "S1",
+   "text": "日本東北，岩手縣北上市。"
+  },
+  {
+   "file": "fin_002_sub.png",
+   "t0": 3.3,
+   "t1": 7.67,
+   "kind": "sub",
+   "shot": "S1",
+   "text": "官網自稱 King of snow 的雪場：夏油高原。"
+  },
+  {
+   "file": "fin_003_card.png",
+   "t0": 8.6,
+   "t1": 13.0,
+   "kind": "card",
+   "shot": "S2",
+   "chained": true,
+   "joined": false
+  },
+  {
+   "file": "fin_004_card.png",
+   "t0": 13.0,
+   "t1": 14.6,
+   "kind": "card",
+   "shot": "S2",
+   "chained": true,
+   "joined": true
+  },
+  {
+   "file": "fin_005_card.png",
+   "t0": 14.6,
+   "t1": 17.7,
+   "kind": "card",
+   "shot": "S2",
+   "chained": false,
+   "joined": true
+  },
+  {
+   "file": "fin_006_card.png",
+   "t0": 9.0,
+   "t1": 11.2,
+   "kind": "card",
+   "shot": "S2",
+   "chained": true,
+   "joined": false
+  },
+  {
+   "file": "fin_007_card.png",
+   "t0": 11.2,
+   "t1": 13.4,
+   "kind": "card",
+   "shot": "S2",
+   "chained": true,
+   "joined": true
+  },
+  {
+   "file": "fin_008_card.png",
+   "t0": 13.4,
+   "t1": 17.7,
+   "kind": "card",
+   "shot": "S2",
+   "chained": false,
+   "joined": true
+  },
+  {
+   "file": "fin_009_sub.png",
+   "t0": 8.58,
+   "t1": 12.89,
+   "kind": "sub",
+   "shot": "S2",
+   "text": "山頂標高 1,070 公尺，山腳 640，"
+  },
+  {
+   "file": "fin_010_sub.png",
+   "t0": 12.89,
+   "t1": 14.87,
+   "kind": "sub",
+   "shot": "S2",
+   "text": "落差 430 公尺。"
+  },
+  {
+   "file": "fin_011_sub.png",
+   "t0": 14.87,
+   "t1": 17.49,
+   "kind": "sub",
+   "shot": "S2",
+   "text": "十四條滑道，五條纜車。"
+  },
+  {
+   "file": "fin_012_card.png",
+   "t0": 19.2,
+   "t1": 20.7,
+   "kind": "card",
+   "shot": "S3",
+   "chained": true,
+   "joined": false
+  },
+  {
+   "file": "fin_013_card.png",
+   "t0": 20.7,
+   "t1": 22.2,
+   "kind": "card",
+   "shot": "S3",
+   "chained": true,
+   "joined": true
+  },
+  {
+   "file": "fin_014_card.png",
+   "t0": 22.2,
+   "t1": 23.7,
+   "kind": "card",
+   "shot": "S3",
+   "chained": true,
+   "joined": true
+  },
+  {
+   "file": "fin_015_card.png",
+   "t0": 23.7,
+   "t1": 25.2,
+   "kind": "card",
+   "shot": "S3",
+   "chained": true,
+   "joined": true
+  },
+  {
+   "file": "fin_016_card.png",
+   "t0": 25.2,
+   "t1": 27.7,
+   "kind": "card",
+   "shot": "S3",
+   "chained": false,
+   "joined": true
+  },
+  {
+   "file": "fin_017_sub.png",
+   "t0": 18.38,
+   "t1": 23.13,
+   "kind": "sub",
+   "shot": "S3",
+   "text": "兩條箱型纜車、一條四人吊椅、兩條雙人吊椅。"
+  },
+  {
+   "file": "fin_018_sub.png",
+   "t0": 23.13,
+   "t1": 28.0,
+   "kind": "sub",
+   "shot": "S3",
+   "text": "最長的第1箱型纜車 1,740 公尺，直上山頂。"
+  },
+  {
+   "file": "fin_019_card.png",
+   "t0": 28.8,
+   "t1": 39.4,
+   "kind": "card",
+   "shot": "S4",
+   "chained": false,
+   "joined": false
+  },
+  {
+   "file": "fin_020_sub.png",
+   "t0": 28.58,
+   "t1": 29.89,
+   "kind": "sub",
+   "shot": "S4",
+   "text": "先看 A 區。"
+  },
+  {
+   "file": "fin_021_sub.png",
+   "t0": 29.89,
+   "t1": 33.41,
+   "kind": "sub",
+   "shot": "S4",
+   "text": "主滑道 A1 全長 2,120 公尺，"
+  },
+  {
+   "file": "fin_022_sub.png",
+   "t0": 33.41,
+   "t1": 35.51,
+   "kind": "sub",
+   "shot": "S4",
+   "text": "是全場最長的一條，"
+  },
+  {
+   "file": "fin_023_sub.png",
+   "t0": 35.51,
+   "t1": 39.05,
+   "kind": "sub",
+   "shot": "S4",
+   "text": "平均坡度 11 度，晚上還能夜滑。"
+  },
+  {
+   "file": "fin_024_card.png",
+   "t0": 40.8,
+   "t1": 49.4,
+   "kind": "card",
+   "shot": "S5",
+   "chained": false,
+   "joined": false
+  },
+  {
+   "file": "fin_025_sub.png",
+   "t0": 40.58,
+   "t1": 42.62,
+   "kind": "sub",
+   "shot": "S5",
+   "text": "中間的 B 區比較兇。"
+  },
+  {
+   "file": "fin_026_sub.png",
+   "t0": 42.62,
+   "t1": 46.44,
+   "kind": "sub",
+   "shot": "S5",
+   "text": "B3 最大坡度 36 度，全場最陡；"
+  },
+  {
+   "file": "fin_027_sub.png",
+   "t0": 46.44,
+   "t1": 49.42,
+   "kind": "sub",
+   "shot": "S5",
+   "text": "B2 最大 33 度，不壓雪。"
+  },
+  {
+   "file": "fin_028_card.png",
+   "t0": 50.8,
+   "t1": 59.4,
+   "kind": "card",
+   "shot": "S6",
+   "chained": false,
+   "joined": false
+  },
+  {
+   "file": "fin_029_sub.png",
+   "t0": 50.58,
+   "t1": 52.05,
+   "kind": "sub",
+   "shot": "S6",
+   "text": "北邊是 C 區。"
+  },
+  {
+   "file": "fin_030_sub.png",
+   "t0": 52.05,
+   "t1": 55.63,
+   "kind": "sub",
+   "shot": "S6",
+   "text": "C4 是 1,570 公尺的初級道，"
+  },
+  {
+   "file": "fin_031_sub.png",
+   "t0": 55.63,
+   "t1": 58.3,
+   "kind": "sub",
+   "shot": "S6",
+   "text": "C2 是 SAJ 公認滑道。"
+  },
+  {
+   "file": "fin_032_card.png",
+   "t0": 61.0,
+   "t1": 77.2,
+   "kind": "card",
+   "shot": "S7",
+   "chained": false,
+   "joined": false
+  },
+  {
+   "file": "fin_033_sub.png",
+   "t0": 60.58,
+   "t1": 64.17,
+   "kind": "sub",
+   "shot": "S7",
+   "text": "想滑最久，從山頂走 A6 全景道，"
+  },
+  {
+   "file": "fin_034_sub.png",
+   "t0": 64.17,
+   "t1": 66.47,
+   "kind": "sub",
+   "shot": "S7",
+   "text": "接 C4 一路繞回基地，"
+  },
+  {
+   "file": "fin_035_sub.png",
+   "t0": 66.47,
+   "t1": 68.48,
+   "kind": "sub",
+   "shot": "S7",
+   "text": "加起來將近三公里。"
+  },
+  {
+   "file": "fin_036_card.png",
+   "t0": 78.6,
+   "t1": 85.5,
+   "kind": "card",
+   "shot": "S8",
+   "chained": false,
+   "joined": false
+  },
+  {
+   "file": "fin_037_sub.png",
+   "t0": 78.58,
+   "t1": 82.93,
+   "kind": "sub",
+   "shot": "S8",
+   "text": "山腳的基地有圓頂大廳、天然溫泉和住宿，"
+  },
+  {
+   "file": "fin_038_sub.png",
+   "t0": 82.93,
+   "t1": 85.25,
+   "kind": "sub",
+   "shot": "S8",
+   "text": "停車場三千個車位。"
+  },
+  {
+   "file": "fin_039_card.png",
+   "t0": 86.6,
+   "t1": 93.7,
+   "kind": "card",
+   "shot": "S9",
+   "chained": false,
+   "joined": false
+  },
+  {
+   "file": "fin_040_sub.png",
+   "t0": 86.0,
+   "t1": 90.46,
+   "kind": "sub",
+   "shot": "S9",
+   "text": "地形來自國土地理院，路線來自 OpenStreetMap，"
+  },
+  {
+   "file": "fin_041_sub.png",
+   "t0": 90.46,
+   "t1": 93.6,
+   "kind": "sub",
+   "shot": "S9",
+   "text": "用 Blender 重建。這不是官方影片。"
+  }
+ ]
+}

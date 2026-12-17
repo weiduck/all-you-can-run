@@ -1,0 +1,382 @@
+{
+ "started": "2026-12-15 07:20:23",
+ "ok": true,
+ "config": {
+  "kind": "finalB",
+  "scale": 100,
+  "eevee_samples": 32,
+  "polish": true,
+  "shots": [
+   "S6",
+   "S7",
+   "S8",
+   "S9A",
+   "S9B"
+  ],
+  "ranges": {},
+  "overlays": false,
+  "allow_step": false,
+  "concat": false,
+  "compare": false,
+  "stills": true,
+  "crf": 14,
+  "preset": "veryfast",
+  "note": "正式片後半：S6 到 S9（1,560 格；S9 冬夏兩段在雲端溶接成一段），其餘同正式A"
+ },
+ "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+ "cpu": "2\nMem:              12           1           8           0           3          11",
+ "blender_build": "5.2.2",
+ "install_sec": 37.6,
+ "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+ "probe": {
+  "rc": 0,
+  "renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+  "gpu_monitor": {
+   "util_max": 25,
+   "mem_max_mib": 905,
+   "mem_start_mib": 0,
+   "samples": 26,
+   "busy": 1
+  },
+  "result": {
+   "shot": "S6",
+   "engine": "eevee",
+   "device": "EEVEE",
+   "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+   "blender": "5.2.2 LTS",
+   "fps": 30,
+   "res": [
+    1920,
+    1080
+   ],
+   "frames": 2,
+   "wanted": 2,
+   "first": 1,
+   "samples": 32,
+   "sec": 2.5,
+   "per_frame": 1.26,
+   "lum": [
+    0.546,
+    0.553
+   ],
+   "bench": {
+    "0": 72.92,
+    "lum0": 0.546,
+    "1": 1.23,
+    "lum1": 0.546
+   },
+   "setup_sec": 1.8,
+   "total_sec": 78.7
+  },
+  "shadow_buffer_full": 0,
+  "tail": []
+ },
+ "seconds": 2101.9,
+ "film": {
+  "shots": {
+   "S6": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "first": 1,
+    "last": 300,
+    "wanted": 300,
+    "gpu_monitor": {
+     "util_max": 97,
+     "mem_max_mib": 1557,
+     "mem_start_mib": 0,
+     "samples": 123,
+     "busy": 66
+    },
+    "wall_sec": 377.2,
+    "shadow_buffer_full": 0,
+    "result": {
+     "shot": "S6",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      1920,
+      1080
+     ],
+     "frames": 300,
+     "wanted": 300,
+     "first": 1,
+     "samples": 32,
+     "sec": 367.8,
+     "per_frame": 1.23,
+     "lum": [
+      0.546,
+      0.553,
+      0.561
+     ],
+     "bench": {
+      "0": 3.75,
+      "lum0": 0.546,
+      "1": 1.24,
+      "lum1": 0.546
+     },
+     "setup_sec": 2.7,
+     "total_sec": 375.7
+    },
+    "rendered": 300,
+    "filled": 0,
+    "short": false
+   },
+   "S7": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "first": 1,
+    "last": 540,
+    "wanted": 540,
+    "gpu_monitor": {
+     "util_max": 97,
+     "mem_max_mib": 1557,
+     "mem_start_mib": 0,
+     "samples": 206,
+     "busy": 107
+    },
+    "wall_sec": 629.9,
+    "shadow_buffer_full": 0,
+    "result": {
+     "shot": "S7",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      1920,
+      1080
+     ],
+     "frames": 540,
+     "wanted": 540,
+     "first": 1,
+     "samples": 32,
+     "sec": 620.5,
+     "per_frame": 1.15,
+     "lum": [
+      0.625,
+      0.6,
+      0.627
+     ],
+     "bench": {
+      "0": 3.24,
+      "lum0": 0.625,
+      "1": 1.15,
+      "lum1": 0.625
+     },
+     "setup_sec": 3.1,
+     "total_sec": 628.2
+    },
+    "rendered": 540,
+    "filled": 0,
+    "short": false
+   },
+   "S8": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "first": 1,
+    "last": 240,
+    "wanted": 240,
+    "gpu_monitor": {
+     "util_max": 97,
+     "mem_max_mib": 1557,
+     "mem_start_mib": 0,
+     "samples": 101,
+     "busy": 52
+    },
+    "wall_sec": 309.7,
+    "shadow_buffer_full": 0,
+    "result": {
+     "shot": "S8",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      1920,
+      1080
+     ],
+     "frames": 240,
+     "wanted": 240,
+     "first": 1,
+     "samples": 32,
+     "sec": 302.4,
+     "per_frame": 1.26,
+     "lum": [
+      0.595,
+      0.573,
+      0.517
+     ],
+     "bench": {
+      "0": 2.55,
+      "lum0": 0.595,
+      "1": 1.25,
+      "lum1": 0.595
+     },
+     "setup_sec": 1.8,
+     "total_sec": 308.2
+    },
+    "rendered": 240,
+    "filled": 0,
+    "short": false
+   },
+   "S9A": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "first": 1,
+    "last": 240,
+    "wanted": 240,
+    "gpu_monitor": {
+     "util_max": 97,
+     "mem_max_mib": 1557,
+     "mem_start_mib": 0,
+     "samples": 101,
+     "busy": 49
+    },
+    "wall_sec": 308.6,
+    "shadow_buffer_full": 0,
+    "result": {
+     "shot": "S9A",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      1920,
+      1080
+     ],
+     "frames": 240,
+     "wanted": 240,
+     "first": 1,
+     "samples": 32,
+     "sec": 300.8,
+     "per_frame": 1.25,
+     "lum": [
+      0.618,
+      0.623,
+      0.628
+     ],
+     "bench": {
+      "0": 2.69,
+      "lum0": 0.618,
+      "1": 1.27,
+      "lum1": 0.618
+     },
+     "setup_sec": 1.8,
+     "total_sec": 306.8
+    },
+    "rendered": 240,
+    "filled": 0,
+    "short": false
+   },
+   "S9B": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "first": 1,
+    "last": 240,
+    "wanted": 240,
+    "gpu_monitor": {
+     "util_max": 89,
+     "mem_max_mib": 1362,
+     "mem_start_mib": 0,
+     "samples": 60,
+     "busy": 28
+    },
+    "wall_sec": 183.8,
+    "shadow_buffer_full": 0,
+    "result": {
+     "shot": "S9B",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      1920,
+      1080
+     ],
+     "frames": 240,
+     "wanted": 240,
+     "first": 1,
+     "samples": 32,
+     "sec": 179.3,
+     "per_frame": 0.75,
+     "lum": [
+      0.492,
+      0.501,
+      0.511
+     ],
+     "bench": {
+      "0": 2.09,
+      "lum0": 0.492,
+      "1": 0.77,
+      "lum1": 0.492
+     },
+     "setup_sec": 0.0,
+     "total_sec": 182.3
+    },
+    "rendered": 240,
+    "filled": 0,
+    "short": false
+   }
+  },
+  "segments": {
+   "S6": {
+    "file": "seg_S6.mp4",
+    "bytes": 28098785,
+    "frames": 300,
+    "sec": 31.9,
+    "note": ""
+   },
+   "S7": {
+    "file": "seg_S7.mp4",
+    "bytes": 57331890,
+    "frames": 540,
+    "sec": 69.6,
+    "note": ""
+   },
+   "S8": {
+    "file": "seg_S8.mp4",
+    "bytes": 32448009,
+    "frames": 240,
+    "sec": 34.8,
+    "note": ""
+   },
+   "S9": {
+    "file": "seg_S9.mp4",
+    "bytes": 15485770,
+    "frames": 240,
+    "sec": 31.2,
+    "note": ""
+   }
+  },
+  "done": [
+   "S6",
+   "S7",
+   "S8",
+   "S9A",
+   "S9B"
+  ],
+  "not_done": [],
+  "gpu_util_max": 97,
+  "gpu_mem_max_mib": 1557,
+  "frames_rendered": 1560,
+  "render_sec": 1770.8,
+  "per_frame_avg": 1.135,
+  "wall_sec": 1981.5,
+  "any_step": false,
+  "any_short": false,
+  "shadow_buffer_full": 0
+ },
+ "finished": "2026-12-15 07:55:25"
+}

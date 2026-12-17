@@ -1,0 +1,3 @@
+{"kind": "finalD", "note": "栂池正式片第 D 份（補件）：第 C 份時間不夠沒算到的結尾 S9A、S9B。1080p、每格都算、近景補強、乾淨畫面不疊字，兩段疊化成 seg_S9.mp4",
+ "scale": 100, "eevee_samples": 32, "polish": true, "shots": ["S9A","S9B"], "ranges": {},
+ "overlays": false, "allow_step": false, "concat": false, "compare": false, "stills": true, "crf": 14, "preset": "veryfast"}

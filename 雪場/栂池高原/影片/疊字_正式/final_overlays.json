@@ -1,0 +1,383 @@
+{
+ "size": [
+  1920,
+  1080
+ ],
+ "total_sec": 94.0,
+ "lead": {
+  "S1": 0.5,
+  "S2": 0.5,
+  "S3": 0.5,
+  "S4": 0.5,
+  "S5": 0.5,
+  "S6": 0.5,
+  "S7": 0.5,
+  "S8": 0.5,
+  "S9": -0.2
+ },
+ "timed": true,
+ "items": [
+  {
+   "file": "fin_000_card.png",
+   "t0": 2.2,
+   "t1": 7.6,
+   "kind": "card",
+   "shot": "S1",
+   "chained": false,
+   "joined": false
+  },
+  {
+   "file": "fin_001_sub.png",
+   "t0": 0.58,
+   "t1": 3.07,
+   "kind": "sub",
+   "shot": "S1",
+   "text": "日本長野縣，小谷村。"
+  },
+  {
+   "file": "fin_002_sub.png",
+   "t0": 3.07,
+   "t1": 7.38,
+   "kind": "sub",
+   "shot": "S1",
+   "text": "標高差超過九百公尺的雪場：栂池高原。"
+  },
+  {
+   "file": "fin_003_card.png",
+   "t0": 8.6,
+   "t1": 13.0,
+   "kind": "card",
+   "shot": "S2",
+   "chained": true,
+   "joined": false
+  },
+  {
+   "file": "fin_004_card.png",
+   "t0": 13.0,
+   "t1": 14.6,
+   "kind": "card",
+   "shot": "S2",
+   "chained": true,
+   "joined": true
+  },
+  {
+   "file": "fin_005_card.png",
+   "t0": 14.6,
+   "t1": 17.7,
+   "kind": "card",
+   "shot": "S2",
+   "chained": false,
+   "joined": true
+  },
+  {
+   "file": "fin_006_card.png",
+   "t0": 9.0,
+   "t1": 11.2,
+   "kind": "card",
+   "shot": "S2",
+   "chained": true,
+   "joined": false
+  },
+  {
+   "file": "fin_007_card.png",
+   "t0": 11.2,
+   "t1": 13.4,
+   "kind": "card",
+   "shot": "S2",
+   "chained": true,
+   "joined": true
+  },
+  {
+   "file": "fin_008_card.png",
+   "t0": 13.4,
+   "t1": 17.7,
+   "kind": "card",
+   "shot": "S2",
+   "chained": false,
+   "joined": true
+  },
+  {
+   "file": "fin_009_sub.png",
+   "t0": 8.58,
+   "t1": 12.21,
+   "kind": "sub",
+   "shot": "S2",
+   "text": "山頂 1,704 公尺，山腳 800，"
+  },
+  {
+   "file": "fin_010_sub.png",
+   "t0": 12.21,
+   "t1": 14.11,
+   "kind": "sub",
+   "shot": "S2",
+   "text": "落差 904 公尺。"
+  },
+  {
+   "file": "fin_011_sub.png",
+   "t0": 14.11,
+   "t1": 17.46,
+   "kind": "sub",
+   "shot": "S2",
+   "text": "十二條滑道，最長可以滑五公里。"
+  },
+  {
+   "file": "fin_012_card.png",
+   "t0": 19.2,
+   "t1": 20.7,
+   "kind": "card",
+   "shot": "S3",
+   "chained": true,
+   "joined": false
+  },
+  {
+   "file": "fin_013_card.png",
+   "t0": 20.7,
+   "t1": 22.2,
+   "kind": "card",
+   "shot": "S3",
+   "chained": true,
+   "joined": true
+  },
+  {
+   "file": "fin_014_card.png",
+   "t0": 22.2,
+   "t1": 23.7,
+   "kind": "card",
+   "shot": "S3",
+   "chained": true,
+   "joined": true
+  },
+  {
+   "file": "fin_015_card.png",
+   "t0": 23.7,
+   "t1": 25.2,
+   "kind": "card",
+   "shot": "S3",
+   "chained": true,
+   "joined": true
+  },
+  {
+   "file": "fin_016_card.png",
+   "t0": 25.2,
+   "t1": 27.7,
+   "kind": "card",
+   "shot": "S3",
+   "chained": false,
+   "joined": true
+  },
+  {
+   "file": "fin_017_sub.png",
+   "t0": 18.58,
+   "t1": 22.52,
+   "kind": "sub",
+   "shot": "S3",
+   "text": "箱型纜車 Eve 全長 4,120 公尺。"
+  },
+  {
+   "file": "fin_018_sub.png",
+   "t0": 22.52,
+   "t1": 25.28,
+   "kind": "sub",
+   "shot": "S3",
+   "text": "模型裡另外畫了十四條吊椅，"
+  },
+  {
+   "file": "fin_019_sub.png",
+   "t0": 25.28,
+   "t1": 27.46,
+   "kind": "sub",
+   "shot": "S3",
+   "text": "其中兩條本季休止。"
+  },
+  {
+   "file": "fin_020_card.png",
+   "t0": 28.8,
+   "t1": 39.4,
+   "kind": "card",
+   "shot": "S4",
+   "chained": false,
+   "joined": false
+  },
+  {
+   "file": "fin_021_sub.png",
+   "t0": 28.58,
+   "t1": 30.03,
+   "kind": "sub",
+   "shot": "S4",
+   "text": "搭 Eve 上山。"
+  },
+  {
+   "file": "fin_022_sub.png",
+   "t0": 30.03,
+   "t1": 32.7,
+   "kind": "sub",
+   "shot": "S4",
+   "text": "從山麓的栂池高原站出發，"
+  },
+  {
+   "file": "fin_023_sub.png",
+   "t0": 32.7,
+   "t1": 34.55,
+   "kind": "sub",
+   "shot": "S4",
+   "text": "中途經過白樺站，"
+  },
+  {
+   "file": "fin_024_sub.png",
+   "t0": 34.55,
+   "t1": 37.06,
+   "kind": "sub",
+   "shot": "S4",
+   "text": "終點是山上的栂の森站。"
+  },
+  {
+   "file": "fin_025_card.png",
+   "t0": 40.8,
+   "t1": 49.4,
+   "kind": "card",
+   "shot": "S5",
+   "chained": false,
+   "joined": false
+  },
+  {
+   "file": "fin_026_sub.png",
+   "t0": 40.58,
+   "t1": 42.47,
+   "kind": "sub",
+   "shot": "S5",
+   "text": "最陡的是チャンピオン滑道，"
+  },
+  {
+   "file": "fin_027_sub.png",
+   "t0": 42.47,
+   "t1": 45.63,
+   "kind": "sub",
+   "shot": "S5",
+   "text": "平均 26 度、最大 35 度；"
+  },
+  {
+   "file": "fin_028_sub.png",
+   "t0": 45.63,
+   "t1": 49.37,
+   "kind": "sub",
+   "shot": "S5",
+   "text": "另一條上級道馬の背，最大 32 度。"
+  },
+  {
+   "file": "fin_029_card.png",
+   "t0": 50.8,
+   "t1": 59.4,
+   "kind": "card",
+   "shot": "S6",
+   "chained": false,
+   "joined": false
+  },
+  {
+   "file": "fin_030_sub.png",
+   "t0": 50.58,
+   "t1": 53.0,
+   "kind": "sub",
+   "shot": "S6",
+   "text": "山麓這一片都是初級道。"
+  },
+  {
+   "file": "fin_031_sub.png",
+   "t0": 53.0,
+   "t1": 54.93,
+   "kind": "sub",
+   "shot": "S6",
+   "text": "鐘の鳴る丘平均 8 度，"
+  },
+  {
+   "file": "fin_032_sub.png",
+   "t0": 54.93,
+   "t1": 58.12,
+   "kind": "sub",
+   "shot": "S6",
+   "text": "からまつ和親の原平均只有 7 度。"
+  },
+  {
+   "file": "fin_033_card.png",
+   "t0": 61.0,
+   "t1": 77.2,
+   "kind": "card",
+   "shot": "S7",
+   "chained": false,
+   "joined": false
+  },
+  {
+   "file": "fin_034_sub.png",
+   "t0": 60.58,
+   "t1": 64.77,
+   "kind": "sub",
+   "shot": "S7",
+   "text": "想滑最久，官方說最長可以滑 5,000 公尺。"
+  },
+  {
+   "file": "fin_035_sub.png",
+   "t0": 64.77,
+   "t1": 67.38,
+   "kind": "sub",
+   "shot": "S7",
+   "text": "現在飛的是中級的ハンの木滑道，"
+  },
+  {
+   "file": "fin_036_sub.png",
+   "t0": 67.38,
+   "t1": 69.43,
+   "kind": "sub",
+   "shot": "S7",
+   "text": "一條就有 3,000 公尺。"
+  },
+  {
+   "file": "fin_037_card.png",
+   "t0": 78.6,
+   "t1": 85.5,
+   "kind": "card",
+   "shot": "S8",
+   "chained": false,
+   "joined": false
+  },
+  {
+   "file": "fin_038_sub.png",
+   "t0": 78.58,
+   "t1": 81.17,
+   "kind": "sub",
+   "shot": "S8",
+   "text": "山麓是栂池高原的旅館街，"
+  },
+  {
+   "file": "fin_039_sub.png",
+   "t0": 81.17,
+   "t1": 84.23,
+   "kind": "sub",
+   "shot": "S8",
+   "text": "箱型纜車的山麓站就在旁邊。"
+  },
+  {
+   "file": "fin_040_card.png",
+   "t0": 86.6,
+   "t1": 93.7,
+   "kind": "card",
+   "shot": "S9",
+   "chained": false,
+   "joined": false
+  },
+  {
+   "file": "fin_041_sub.png",
+   "t0": 86.0,
+   "t1": 90.46,
+   "kind": "sub",
+   "shot": "S9",
+   "text": "地形來自國土地理院，路線來自 OpenStreetMap，"
+  },
+  {
+   "file": "fin_042_sub.png",
+   "t0": 90.46,
+   "t1": 93.6,
+   "kind": "sub",
+   "shot": "S9",
+   "text": "用 Blender 重建。這不是官方影片。"
+  }
+ ]
+}

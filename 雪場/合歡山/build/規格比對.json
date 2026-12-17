@@ -1,0 +1,45 @@
+{
+ "courses": [
+  {
+   "name": "主滑雪道",
+   "diff": "intermediate",
+   "note": "纜車東南側的草坡，從山頂站滑回松雪樓；位置推定（舊圖上纜車西北側下半段是冷杉林），1965 年林務局規劃寫滑雪道長 420 m",
+   "official_len": 420,
+   "official_avg": null,
+   "official_max": null,
+   "model_len": 385.9,
+   "drop": 149.4,
+   "model_avg": 23.0,
+   "model_max50": 31.5,
+   "top_z": 3269.9,
+   "bottom_z": 3120.5
+  },
+  {
+   "name": "樓前雪坡",
+   "diff": "easy",
+   "note": "松雪樓下方到滑雪訓練中心的緩坡；國家檔案的比賽老照片（拍攝年份沒查到）就是在這片坡上拍的，路線推定",
+   "official_len": null,
+   "official_avg": null,
+   "official_max": null,
+   "model_len": 161.3,
+   "drop": 25.5,
+   "model_avg": 9.1,
+   "model_max50": 11.7,
+   "top_z": 3117.1,
+   "bottom_z": 3091.6
+  }
+ ],
+ "lifts": [
+  {
+   "osm_name": "滑雪纜車",
+   "name": "滑雪纜車",
+   "zh": "滑雪纜車",
+   "official_len": 400,
+   "kind": "single",
+   "tower_h": 7.0,
+   "model_len": 396.3,
+   "base_z": 3122.1,
+   "top_z": 3278.4
+  }
+ ]
+}

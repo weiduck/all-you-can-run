@@ -1,0 +1,19 @@
+{
+ "kind": "finalS1",
+ "note": "蔵王正式片 S1：開場飛入。一段一份（蔵王模型重，兩段一份怕超過一件 60 分鐘）。1080p、每格都算、近景補強、乾淨畫面不疊字、不接片（十四份都算完再本機合）",
+ "scale": 100,
+ "eevee_samples": 32,
+ "polish": true,
+ "shots": [
+  "S1"
+ ],
+ "ranges": {},
+ "overlays": false,
+ "allow_step": false,
+ "concat": false,
+ "compare": false,
+ "stills": true,
+ "crf": 14,
+ "preset": "veryfast",
+ "code": "zao"
+}

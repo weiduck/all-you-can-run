@@ -1,0 +1,204 @@
+{
+ "started": "2026-12-15 22:09:41",
+ "ok": true,
+ "config": {
+  "code": "tsugaike",
+  "kind": "finalD",
+  "scale": 100,
+  "eevee_samples": 32,
+  "polish": true,
+  "shots": [
+   "S9A",
+   "S9B"
+  ],
+  "ranges": {},
+  "overlays": false,
+  "allow_step": false,
+  "concat": false,
+  "compare": false,
+  "stills": true,
+  "crf": 14,
+  "preset": "veryfast",
+  "note": "栂池正式片第 D 份（補件）：第 C 份時間不夠沒算到的結尾 S9A、S9B。1080p、每格都算、近景補強、乾淨畫面不疊字，兩段疊化成 seg_S9.mp4"
+ },
+ "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+ "cpu": "2\nMem:              12           1           8           0           3          11",
+ "blender_build": "5.2.2",
+ "scene_parts": 2,
+ "install_sec": 38.2,
+ "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+ "probe": {
+  "rc": 0,
+  "renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+  "gpu_monitor": {
+   "util_max": 45,
+   "mem_max_mib": 1107,
+   "mem_start_mib": 0,
+   "samples": 29,
+   "busy": 1
+  },
+  "result": {
+   "shot": "S9A",
+   "engine": "eevee",
+   "device": "EEVEE",
+   "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+   "blender": "5.2.2 LTS",
+   "fps": 30,
+   "res": [
+    1920,
+    1080
+   ],
+   "frames": 2,
+   "wanted": 2,
+   "first": 1,
+   "samples": 32,
+   "sec": 4.9,
+   "per_frame": 2.46,
+   "lum": [
+    0.691,
+    0.698
+   ],
+   "bench": {
+    "0": 72.54,
+    "lum0": 0.691,
+    "1": 2.69,
+    "lum1": 0.691
+   },
+   "setup_sec": 6.2,
+   "total_sec": 86.8
+  },
+  "shadow_buffer_full": 0,
+  "tail": []
+ },
+ "seconds": 924.0,
+ "film": {
+  "shots": {
+   "S9A": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "first": 1,
+    "last": 240,
+    "wanted": 240,
+    "gpu_monitor": {
+     "util_max": 94,
+     "mem_max_mib": 1759,
+     "mem_start_mib": 0,
+     "samples": 173,
+     "busy": 65
+    },
+    "wall_sec": 525.8,
+    "shadow_buffer_full": 0,
+    "result": {
+     "shot": "S9A",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      1920,
+      1080
+     ],
+     "frames": 240,
+     "wanted": 240,
+     "first": 1,
+     "samples": 32,
+     "sec": 511.7,
+     "per_frame": 2.13,
+     "lum": [
+      0.691,
+      0.698,
+      0.704
+     ],
+     "bench": {
+      "0": 4.91,
+      "lum0": 0.691,
+      "1": 2.61,
+      "lum1": 0.691
+     },
+     "setup_sec": 4.0,
+     "total_sec": 523.6
+    },
+    "rendered": 240,
+    "filled": 0,
+    "short": false
+   },
+   "S9B": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "first": 1,
+    "last": 240,
+    "wanted": 240,
+    "gpu_monitor": {
+     "util_max": 87,
+     "mem_max_mib": 1384,
+     "mem_start_mib": 0,
+     "samples": 77,
+     "busy": 35
+    },
+    "wall_sec": 236.8,
+    "shadow_buffer_full": 0,
+    "result": {
+     "shot": "S9B",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      1920,
+      1080
+     ],
+     "frames": 240,
+     "wanted": 240,
+     "first": 1,
+     "samples": 32,
+     "sec": 229.9,
+     "per_frame": 0.96,
+     "lum": [
+      0.608,
+      0.618,
+      0.627
+     ],
+     "bench": {
+      "0": 2.57,
+      "lum0": 0.608,
+      "1": 1.03,
+      "lum1": 0.608
+     },
+     "setup_sec": 0.2,
+     "total_sec": 234.1
+    },
+    "rendered": 240,
+    "filled": 0,
+    "short": false
+   }
+  },
+  "segments": {
+   "S9": {
+    "file": "seg_S9.mp4",
+    "bytes": 10317369,
+    "frames": 240,
+    "sec": 29.9,
+    "note": ""
+   }
+  },
+  "done": [
+   "S9A",
+   "S9B"
+  ],
+  "not_done": [],
+  "gpu_util_max": 94,
+  "gpu_mem_max_mib": 1759,
+  "frames_rendered": 480,
+  "render_sec": 741.6,
+  "per_frame_avg": 1.545,
+  "wall_sec": 794.5,
+  "any_step": false,
+  "any_short": false,
+  "shadow_buffer_full": 0
+ },
+ "finished": "2026-12-15 22:25:05"
+}

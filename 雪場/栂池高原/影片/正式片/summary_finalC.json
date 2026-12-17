@@ -1,0 +1,216 @@
+{
+ "started": "2026-12-15 21:32:06",
+ "ok": true,
+ "config": {
+  "code": "tsugaike",
+  "kind": "finalC",
+  "scale": 100,
+  "eevee_samples": 32,
+  "polish": true,
+  "shots": [
+   "S7",
+   "S8",
+   "S9A",
+   "S9B"
+  ],
+  "ranges": {},
+  "overlays": false,
+  "allow_step": false,
+  "concat": false,
+  "compare": false,
+  "stills": true,
+  "crf": 14,
+  "preset": "veryfast",
+  "note": "栂池正式片第 C 份：1080p、每格都算、近景補強、乾淨畫面不疊字。每段另外切一支 seg_<段>.mp4，回來在本機合字卡、字幕、旁白、音樂"
+ },
+ "gpu": "Tesla T4, 15360 MiB, 580.82.07",
+ "cpu": "2\nMem:              12           1           8           0           3          11",
+ "blender_build": "5.2.2",
+ "scene_parts": 2,
+ "install_sec": 42.7,
+ "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+ "probe": {
+  "rc": 0,
+  "renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+  "gpu_monitor": {
+   "util_max": 88,
+   "mem_max_mib": 1669,
+   "mem_start_mib": 0,
+   "samples": 32,
+   "busy": 4
+  },
+  "result": {
+   "shot": "S7",
+   "engine": "eevee",
+   "device": "EEVEE",
+   "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+   "blender": "5.2.2 LTS",
+   "fps": 30,
+   "res": [
+    1920,
+    1080
+   ],
+   "frames": 2,
+   "wanted": 2,
+   "first": 1,
+   "samples": 32,
+   "sec": 4.8,
+   "per_frame": 2.39,
+   "lum": [
+    0.646,
+    0.587
+   ],
+   "bench": {
+    "0": 79.37,
+    "lum0": 0.646,
+    "1": 2.84,
+    "lum1": 0.646
+   },
+   "setup_sec": 6.4,
+   "total_sec": 94.0
+  },
+  "shadow_buffer_full": 0,
+  "tail": []
+ },
+ "seconds": 2078.9,
+ "film": {
+  "shots": {
+   "S7": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "first": 1,
+    "last": 540,
+    "wanted": 540,
+    "gpu_monitor": {
+     "util_max": 95,
+     "mem_max_mib": 1833,
+     "mem_start_mib": 0,
+     "samples": 409,
+     "busy": 144
+    },
+    "wall_sec": 1245.0,
+    "shadow_buffer_full": 0,
+    "result": {
+     "shot": "S7",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      1920,
+      1080
+     ],
+     "frames": 540,
+     "wanted": 540,
+     "first": 1,
+     "samples": 32,
+     "sec": 1229.5,
+     "per_frame": 2.28,
+     "lum": [
+      0.646,
+      0.587,
+      0.661
+     ],
+     "bench": {
+      "0": 4.21,
+      "lum0": 0.646,
+      "1": 2.25,
+      "lum1": 0.646
+     },
+     "setup_sec": 6.4,
+     "total_sec": 1242.8
+    },
+    "rendered": 540,
+    "filled": 0,
+    "short": false
+   },
+   "S8": {
+    "rc": 0,
+    "attempt": 1,
+    "step": 1,
+    "first": 1,
+    "last": 240,
+    "wanted": 240,
+    "gpu_monitor": {
+     "util_max": 93,
+     "mem_max_mib": 1758,
+     "mem_start_mib": 0,
+     "samples": 187,
+     "busy": 73
+    },
+    "wall_sec": 569.7,
+    "shadow_buffer_full": 0,
+    "result": {
+     "shot": "S8",
+     "engine": "eevee",
+     "device": "EEVEE",
+     "gpu_renderer": "OPENGL | NVIDIA Corporation | Tesla T4/PCIe/SSE2 | 4.6.0 NVIDIA 580.82.07",
+     "blender": "5.2.2 LTS",
+     "fps": 30,
+     "res": [
+      1920,
+      1080
+     ],
+     "frames": 240,
+     "wanted": 240,
+     "first": 1,
+     "samples": 32,
+     "sec": 554.8,
+     "per_frame": 2.31,
+     "lum": [
+      0.638,
+      0.62,
+      0.583
+     ],
+     "bench": {
+      "0": 4.53,
+      "lum0": 0.638,
+      "1": 2.64,
+      "lum1": 0.638
+     },
+     "setup_sec": 4.3,
+     "total_sec": 566.7
+    },
+    "rendered": 240,
+    "filled": 0,
+    "short": false
+   }
+  },
+  "segments": {
+   "S7": {
+    "file": "seg_S7.mp4",
+    "bytes": 57982245,
+    "frames": 540,
+    "sec": 80.3,
+    "note": ""
+   },
+   "S8": {
+    "file": "seg_S8.mp4",
+    "bytes": 32133689,
+    "frames": 240,
+    "sec": 40.4,
+    "note": ""
+   }
+  },
+  "done": [
+   "S7",
+   "S8"
+  ],
+  "not_done": [
+   "S9A",
+   "S9B"
+  ],
+  "gpu_util_max": 95,
+  "gpu_mem_max_mib": 1833,
+  "frames_rendered": 780,
+  "render_sec": 1784.3,
+  "per_frame_avg": 2.288,
+  "wall_sec": 1937.3,
+  "any_step": false,
+  "any_short": false,
+  "shadow_buffer_full": 0
+ },
+ "finished": "2026-12-15 22:06:45"
+}
